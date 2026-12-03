@@ -1,0 +1,10 @@
+{
+ "Redis":["redis"],"Memcached":["memcache"],"Kafka":["kafka"],"Kubernetes":["kubernetes","k8s"],"Docker":["docker","container"],
+ "MySQL":["mysql","vitess"],"PostgreSQL":["postgres"],"MongoDB":["mongo"],"Cassandra":["cassandra"],"Elasticsearch":["elasticsearch","lucene","solr"],
+ "Spark":["spark"],"Hadoop":["hadoop","hdfs"],"Airflow":["airflow"],"TensorFlow":["tensorflow"],"Python":["python"],"Java":["java ","jvm"],"Go":[" go ","golang"],
+ "Node.js":["nodejs","node.js"],"Linux":["linux"],"CDN":["cdn"],"Kubernetes/Mesh":["istio","service mesh","envoy"],
+ "Sharding":["shard"],"Réplication":["replicat"],"Cohérence":["consisten","consensus","paxos","raft"],"Temps réel":["real-time","realtime","streaming"],
+ "Mobile":["ios","android","mobile"],"Sécurité":["security","authentication","iam","firewall","malware","privacy","encrypt"],
+ "Chaos":["chaos","failure","resilien","resilien"],"Observabilité":["monitoring","tracing","alerting","observability","metrics","logging"],
+ "Migration":["migrat","moving"],"Coût":["cost","saving"],"Latence":["latency","fast","speed"],"Paiement":["payment","transaction"]
+}

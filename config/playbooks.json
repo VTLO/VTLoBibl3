@@ -1,0 +1,62 @@
+[
+{"id":"lent","icon":"⚡","title":"Mon système est lent","pitch":"Comprendre si c'est un problème de montée en charge ou de performance, puis agir.","niveau":"Débutant","steps":[
+ {"t":"Poser le diagnostic","do":"Notez : lent pour 1 utilisateur (performance) ou seulement sous charge (échelle) ?","picks":[{"where":{"section":"Principle","title_re":"latency|bottleneck|linux performance|performance is a feature|workflow"},"limit":5}]},
+ {"t":"Mettre en cache","do":"Listez 3 données lues souvent et rarement modifiées.","picks":[{"where":{"topic":"Distributed Caching","role":"reference"},"limit":1},{"where":{"topic":"Distributed Caching","role":"cas"},"limit":4,"diverse":true}]},
+ {"t":"Optimiser la machine","do":"Relevez CPU, mémoire, disque, réseau avant de toucher au code.","picks":[{"where":{"topic":"Performance Optimization on OS, Storage, Database, Network"},"limit":5,"diverse":true}]},
+ {"t":"Alléger la page","do":"Mesurez le poids des images/vidéos et le temps de chargement.","picks":[{"where":{"topic":"Performance Optimization on Image, Video, Page Load"},"limit":4},{"where":{"topic":"Performance Optimization by Brotli Compression","role":"reference"},"limit":1}]}]},
+{"id":"panne","icon":"◉","title":"Mon système tombe en panne","pitch":"Construire la résilience : basculer, répartir, couper les cascades.","niveau":"Intermédiaire","steps":[
+ {"t":"Accepter la panne","do":"Écrivez la liste de ce qui peut casser et ce qui doit continuer.","picks":[{"where":{"topic":"Resilience Engineering: Learning to Embrace Failure"},"limit":4,"diverse":true},{"where":{"section":"Principle","title_re":"failure|resilien|self-healing|chaos"},"limit":3}]},
+ {"t":"Basculer (failover)","do":"Définissez un plan B testé pour votre base et votre serveur principaux.","picks":[{"where":{"topic":"Failover"},"limit":4}]},
+ {"t":"Répartir la charge","do":"Choisissez où placer le répartiteur et comment vérifier la santé des serveurs.","picks":[{"where":{"topic":"Load Balancing"},"limit":4,"diverse":true}]},
+ {"t":"Stopper les cascades","do":"Fixez un délai d'attente et un disjoncteur par dépendance externe.","picks":[{"where":{"topic":"Circuit Breaker"},"limit":4,"diverse":true},{"where":{"topic":"Timeouts"},"limit":3}]},
+ {"t":"Voir la panne arriver","do":"Définissez 3 alertes avec un seuil chiffré.","picks":[{"where":{"topic":"Distributed Monitoring and Alerting"},"limit":3,"diverse":true}]}]},
+{"id":"pic","icon":"▲","title":"Je prépare un pic de trafic","pitch":"Soldes, lancement, campagne : tenir la charge sans tout réécrire.","niveau":"Intermédiaire","steps":[
+ {"t":"Étudier un cas réel","do":"Repérez 2 idées réutilisables dans votre contexte.","picks":[{"where":{"title_re":"80K RPS|Global Events|Shopping Holiday|Live Videos"},"limit":4}]},
+ {"t":"Limiter le débit","do":"Définissez un quota par client ou par clé.","picks":[{"where":{"topic":"Rate Limiting"},"limit":4,"diverse":true}]},
+ {"t":"Monter en charge automatiquement","do":"Choisissez la métrique qui déclenche l'ajout de serveurs.","picks":[{"where":{"topic":"Autoscaling"},"limit":4,"diverse":true}]},
+ {"t":"Tester avant le jour J","do":"Planifiez un test de charge avec un volume cible chiffré.","picks":[{"where":{"title_re":"load test|load-test|stress"},"limit":3}]}]},
+{"id":"bdd","icon":"▤","title":"Choisir et faire grandir ma base de données","pitch":"SQL ou NoSQL, réplication, partage (sharding), séries temporelles.","niveau":"Intermédiaire","steps":[
+ {"t":"Choisir le bon type","do":"Décrivez vos données et vos accès : lectures, écritures, relations.","picks":[{"where":{"section":"Principle","title_re":"sql|nosql|acid|base|cap |cp databases|sharding|polyglot|consisten"},"limit":7}]},
+ {"t":"Relationnel","do":"Repérez votre première limite : lectures, écritures ou taille ?","picks":[{"where":{"topic":"Relational Databases","role":"reference"},"limit":1},{"where":{"topic":"Relational Databases","role":"cas"},"limit":5,"diverse":true}]},
+ {"t":"NoSQL","do":"Comparez avec votre modèle de données actuel.","picks":[{"where":{"topic":"NoSQL Databases"},"limit":4,"diverse":true}]},
+ {"t":"Séries temporelles","do":"Utile si vous stockez des mesures datées (capteurs, métriques).","picks":[{"where":{"topic":"Time Series Databases"},"limit":3,"diverse":true}]}]},
+{"id":"micro","icon":"◫","title":"Passer aux microservices (ou pas)","pitch":"Peser monolithe vs microservices avant de migrer.","niveau":"Avancé","steps":[
+ {"t":"Peser le pour et le contre","do":"Écrivez 3 raisons de migrer et 3 raisons de rester.","picks":[{"where":{"section":"Principle","title_re":"monolith|microservice|over.?engineer|simplicity|reuse|clean architecture|cohesion"},"limit":6}]},
+ {"t":"Cas de migration","do":"Notez la taille d'équipe et le déclencheur de chaque cas.","picks":[{"where":{"topic":"Microservices and Orchestration","title_re":"architecture|nubank|medium|soundcloud|uber|bbc|nanoservice"},"limit":6,"diverse":true}]},
+ {"t":"Conteneurs & Kubernetes","do":"Décidez si vous avez besoin d'orchestration dès le départ.","picks":[{"where":{"topic":"Microservices and Orchestration","title_re":"docker|container|kubernetes"},"limit":6,"diverse":true}]},
+ {"t":"Tracer les appels","do":"Choisissez un identifiant de requête commun à tous les services.","picks":[{"where":{"topic":"Distributed Tracking, Tracing, and Measuring"},"limit":4,"diverse":true}]}]},
+{"id":"events","icon":"⇄","title":"Mettre en place files & événements","pitch":"Découpler les services avec messages, files et flux d'événements.","niveau":"Intermédiaire","steps":[
+ {"t":"Comprendre le principe","do":"Identifiez un traitement qui peut devenir asynchrone.","picks":[{"where":{"topic":"Distributed Messaging, Queuing, and Event Streaming","role":"reference"},"limit":1},{"where":{"section":"Principle","title_re":"sync|event"},"limit":2}]},
+ {"t":"Cas d'usage réels","do":"Repérez la techno et le volume de messages de chaque cas.","picks":[{"where":{"topic":"Distributed Messaging, Queuing, and Event Streaming"},"limit":7,"diverse":true}]},
+ {"t":"Planifier les tâches","do":"Listez vos tâches récurrentes et leur ordre de dépendance.","picks":[{"where":{"topic":"Distributed Scheduling"},"limit":4,"diverse":true}]}]},
+{"id":"obs","icon":"◎","title":"Voir ce qui se passe (observabilité)","pitch":"Journaux, métriques, traces et alertes utiles.","niveau":"Débutant","steps":[
+ {"t":"Supervision & alertes","do":"Définissez 3 indicateurs : trafic, erreurs, latence.","picks":[{"where":{"topic":"Distributed Monitoring and Alerting"},"limit":6,"diverse":true}]},
+ {"t":"Journaux","do":"Choisissez où centraliser les journaux et combien de temps les garder.","picks":[{"where":{"topic":"Distributed Logging"},"limit":5,"diverse":true}]},
+ {"t":"Traces","do":"Ajoutez un identifiant de corrélation dans vos journaux.","picks":[{"where":{"topic":"Distributed Tracking, Tracing, and Measuring"},"limit":5,"diverse":true}]}]},
+{"id":"secu","icon":"▣","title":"Sécuriser à l'échelle","pitch":"Accès, secrets, détection et audit dans un système distribué.","niveau":"Intermédiaire","steps":[
+ {"t":"Référence & principes","do":"Listez qui accède à quoi dans votre système.","picks":[{"where":{"topic":"Distributed Security","role":"reference"},"limit":1},{"where":{"topic":"Distributed Security","title_re":"iam|access|privilege|authentication|identity|key"},"limit":5,"diverse":true}]},
+ {"t":"Détecter et auditer","do":"Choisissez les 3 événements à toujours journaliser.","picks":[{"where":{"topic":"Distributed Security","title_re":"detect|audit|scan|alert|malware|forensic|vulnerab"},"limit":5,"diverse":true}]},
+ {"t":"Cloud & conteneurs","do":"Vérifiez les droits de vos comptes cloud et conteneurs.","picks":[{"where":{"topic":"Distributed Security","title_re":"aws|kubernetes|container|cloud|cilium"},"limit":4}]}]},
+{"id":"recherche","icon":"⌕","title":"Ajouter une recherche performante","pitch":"Moteur de recherche distribué, indexation, pertinence.","niveau":"Intermédiaire","steps":[
+ {"t":"Les bases","do":"Décidez ce que vous indexez et comment la fraîcheur compte.","picks":[{"where":{"topic":"Distributed Searching","role":"reference"},"limit":1},{"where":{"topic":"Distributed Searching","title_re":"elasticsearch|lucene|solr"},"limit":4,"diverse":true}]},
+ {"t":"Retours d'expérience","do":"Repérez les pièges de volume et de latence.","picks":[{"where":{"topic":"Distributed Searching"},"limit":6,"diverse":true}]}]},
+{"id":"ml","icon":"✦","title":"Données & machine learning à grande échelle","pitch":"Plateformes de données, pipelines et ML distribué.","niveau":"Avancé","steps":[
+ {"t":"Plateforme de données","do":"Dessinez le chemin d'une donnée de la source au tableau de bord.","picks":[{"where":{"topic":"Big Data","title_re":"data platform|data infrastructure|ingestion|pipeline"},"limit":6,"diverse":true}]},
+ {"t":"ML en production","do":"Identifiez l'étape la plus manuelle de votre cycle d'entraînement.","picks":[{"where":{"topic":"Distributed Machine Learning","title_re":"platform|pipeline|ml |machine learning|feature|serving"},"limit":6,"diverse":true}]},
+ {"t":"Orchestrer","do":"Choisissez un orchestrateur et listez vos 5 premiers flux.","picks":[{"where":{"title_re":"airflow"},"limit":4,"diverse":true}]}]},
+{"id":"ci","icon":"⟳","title":"Accélérer CI/CD et dépôts","pitch":"Builds rapides, dépendances maîtrisées, livraison continue.","niveau":"Intermédiaire","steps":[
+ {"t":"CI/CD à grande échelle","do":"Mesurez la durée de votre pipeline et ses étapes lentes.","picks":[{"where":{"topic":"Scaling Continuous Integration and Continuous Delivery"},"limit":6,"diverse":true}]},
+ {"t":"Dépôts & configuration","do":"Décidez monorepo ou multi-repos et comment gérer la config.","picks":[{"where":{"topic":"Distributed Repositories, Dependencies, and Configurations Management"},"limit":6,"diverse":true}]}]},
+{"id":"entretien","icon":"✎","title":"Préparer un entretien de design système","pitch":"Méthode, questions types et architectures à connaître.","niveau":"Débutant","steps":[
+ {"t":"La méthode","do":"Entraînez-vous à cadrer en 5 minutes : besoins, volumes, contraintes.","picks":[{"where":{"topic":"Designing Large-Scale Systems"},"limit":8}]},
+ {"t":"Le bas niveau","do":"Révisez réseau, base, stockage, verrous.","picks":[{"where":{"topic":"Explaining Low-Level Systems (OS, Network/Protocol, Database, Storage)"},"limit":4},{"where":{"topic":"\"What Happens When... and How\" Questions"},"limit":4}]},
+ {"t":"Architectures à dessiner","do":"Choisissez-en 3 et redessinez-les de mémoire.","picks":[{"where":{"section":"Architecture","title_re":"tech stack|back-end|architecture of"},"limit":6,"diverse":true}]},
+ {"t":"Conférences clés","do":"Regardez une conférence et notez les chiffres cités.","picks":[{"where":{"section":"Talk","format":"video"},"limit":5,"diverse":true}]}]},
+{"id":"equipe","icon":"☷","title":"Structurer et faire grandir mon équipe","pitch":"Recrutement, rôles, décisions et culture.","niveau":"Débutant","steps":[
+ {"t":"Rôles et niveaux","do":"Écrivez les rôles actuels et ce qui manque.","picks":[{"where":{"section":"Organization","title_re":"level|role|career|framework"},"limit":4}]},
+ {"t":"Passer à l'échelle l'équipe","do":"Choisissez la taille d'équipe cible à 12 mois.","picks":[{"where":{"section":"Organization","title_re":"scaling|scale|growing|1000|team"},"limit":7,"diverse":true}]},
+ {"t":"Culture & communication","do":"Définissez un rituel de décision partagé.","picks":[{"where":{"section":"Organization","title_re":"culture|decision|communicat|hiring|manag|agile"},"limit":5,"diverse":true}]}]},
+{"id":"essentiel","icon":"◈","title":"Les lectures essentielles (parcours court)","pitch":"Le socle à connaître avant de construire quoi que ce soit.","niveau":"Débutant","steps":[
+ {"t":"Les fondamentaux","do":"Lisez-en un par jour et résumez-le en 3 lignes.","picks":[{"where":{"section":"Principle","title_re":"giant-scale|large distributed|twelve-factor|cap theorem|latency|scalability worst|chaos|api"},"limit":8}]},
+ {"t":"Une conférence","do":"Regardez-en une complète.","picks":[{"where":{"section":"Talk","format":"video"},"limit":2,"diverse":true}]}]}
+]
