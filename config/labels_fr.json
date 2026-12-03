@@ -1,0 +1,90 @@
+{
+ "sections": {
+  "Principle": {
+   "fr": "Principes",
+   "icon": "◈",
+   "hint": "Les règles de base : à lire avant de construire"
+  },
+  "Scalability": {
+   "fr": "Passage à l'échelle",
+   "icon": "⇪",
+   "hint": "Cache, files de messages, bases de données, microservices…"
+  },
+  "Availability": {
+   "fr": "Disponibilité",
+   "icon": "◉",
+   "hint": "Rester en ligne : bascule, répartition de charge, limitation de débit"
+  },
+  "Stability": {
+   "fr": "Stabilité",
+   "icon": "▣",
+   "hint": "Ne pas s'effondrer en cascade : disjoncteurs, délais d'attente"
+  },
+  "Performance": {
+   "fr": "Performance",
+   "icon": "⚡",
+   "hint": "Aller plus vite pour un seul utilisateur"
+  },
+  "Intelligence": {
+   "fr": "Données & IA",
+   "icon": "✦",
+   "hint": "Big data et apprentissage automatique à grande échelle"
+  },
+  "Architecture": {
+   "fr": "Architectures réelles",
+   "icon": "▦",
+   "hint": "Schémas complets de systèmes en production"
+  },
+  "Interview": {
+   "fr": "Entretien de conception",
+   "icon": "✎",
+   "hint": "Se préparer à un entretien de design système"
+  },
+  "Organization": {
+   "fr": "Organisation d'équipe",
+   "icon": "☷",
+   "hint": "Recruter, structurer, faire grandir une équipe tech"
+  },
+  "Talk": {
+   "fr": "Conférences",
+   "icon": "▶",
+   "hint": "Vidéos et présentations d'ingénieurs"
+  }
+ },
+ "topics": {
+  "Microservices and Orchestration": "Microservices & orchestration",
+  "Distributed Caching": "Cache distribué",
+  "HTTP Caching and CDN": "Cache HTTP & CDN",
+  "Distributed Locking": "Verrous distribués",
+  "Distributed Tracking, Tracing, and Measuring": "Traçage & mesure distribués",
+  "Distributed Scheduling": "Planification de tâches distribuées",
+  "Distributed Monitoring and Alerting": "Supervision & alertes",
+  "Distributed Security": "Sécurité distribuée",
+  "Distributed Messaging, Queuing, and Event Streaming": "Messagerie, files & flux d'événements",
+  "Distributed Logging": "Journalisation distribuée",
+  "Distributed Searching": "Recherche distribuée",
+  "Distributed Storage": "Stockage distribué",
+  "Relational Databases": "Bases relationnelles (SQL)",
+  "NoSQL Databases": "Bases NoSQL",
+  "Time Series Databases": "Bases de séries temporelles",
+  "Scaling Continuous Integration and Continuous Delivery": "CI/CD à grande échelle",
+  "Resilience Engineering: Learning to Embrace Failure": "Ingénierie de la résilience",
+  "Failover": "Bascule (failover)",
+  "Load Balancing": "Répartition de charge",
+  "Rate Limiting": "Limitation de débit",
+  "Autoscaling": "Mise à l'échelle automatique",
+  "Circuit Breaker": "Disjoncteur (circuit breaker)",
+  "Timeouts": "Délais d'attente (timeouts)",
+  "Performance Optimization on OS, Storage, Database, Network": "Optimiser OS, stockage, base, réseau",
+  "Performance Optimization by Tuning Garbage Collection": "Régler le ramasse-miettes (GC)",
+  "Performance Optimization on Image, Video, Page Load": "Optimiser images, vidéo, chargement de page",
+  "Performance Optimization by Brotli Compression": "Compression Brotli",
+  "Performance Optimization on Languages and Frameworks": "Optimiser langages & frameworks",
+  "Big Data": "Big data",
+  "Distributed Machine Learning": "Apprentissage automatique distribué",
+  "Designing Large-Scale Systems": "Concevoir des systèmes à grande échelle",
+  "Explaining Low-Level Systems (OS, Network/Protocol, Database, Storage)": "Expliquer les systèmes bas niveau",
+  "\"What Happens When... and How\" Questions": "Questions « que se passe-t-il quand… »",
+  "Distributed Repositories, Dependencies, and Configurations Management": "Dépôts, dépendances & configuration"
+ }
+}
