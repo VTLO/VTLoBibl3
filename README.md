@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="VTLoBibl3" width="100%"></p>
+
 # VTLoBibl3 — pipeline & application
 
 Transforme la liste de lecture *awesome-scalability* (zip fourni) en une base interrogeable (**VTLoBibl3**) et en une application web française autonome, centrée sur des **parcours de mise en route**.
